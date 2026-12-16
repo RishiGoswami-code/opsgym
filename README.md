@@ -196,6 +196,9 @@ and model results are added only from committed runs. The
 instances are deliberately small, so that every reference optimum can be proven
 in seconds.
 
+CI runs the tests (including the golden task hashes), the quickstart and the
+committed-baseline check on Linux (Python 3.10 and 3.13), macOS (3.13) and Windows (3.13).
+
 opsgym is built by [Skelf Labs](https://github.com/skelf-labs), an open-research AI
 lab based in Scotland, as part of its work on environments whose rewards are
 computed by the world rather than judged. Its warehouse simulator,
